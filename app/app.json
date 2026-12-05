@@ -1,0 +1,11 @@
+{
+  "id": "com.cosmos.bootloader.refind",
+  "name": "rEFInd",
+  "version": "1.0.0",
+  "kind": "tool",
+  "entry": "index.html",
+  "permissions": [],
+  "provides": [
+    "refind"
+  ]
+}

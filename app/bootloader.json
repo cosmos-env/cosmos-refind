@@ -1,0 +1,8 @@
+{
+  "bootloader": "refind",
+  "upstream": "rEFInd Boot Manager",
+  "repo": "https://sourceforge.net/projects/refind/",
+  "screenshot": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/REFInd_boot_selection_screenshot.png/960px-REFInd_boot_selection_screenshot.png",
+  "screenshot_page": "https://commons.wikimedia.org/wiki/File:REFInd_boot_selection_screenshot.png",
+  "description": "Graphical boot manager: OS icon tiles with a cursor triangle, tool-icon row, help line at the bottom."
+}
